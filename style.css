@@ -1,0 +1,56 @@
+body { font-family: "Segoe UI", 
+    Arial, sans-serif; 
+    font-size: 14px; }
+
+.container { max-width: 900px; 
+    margin: 40px auto; 
+    border: 1px solid #ddd; }
+
+.form-box { max-width: 420px; 
+    padding: 20px; }
+
+table { width: 100%; 
+    border-collapse: collapse; }
+
+th { background: #007cba; 
+    color: #fff; }
+
+th, td { border: 1px solid #ddd; 
+    padding: 10px; }
+
+.col_number, .col_chkbox { text-align: center; 
+    width: 90px; }
+
+.col_text { text-align: left; }
+
+.summary { display: flex; 
+    justify-content: space-between; 
+    background: #eee; padding: 12px; }
+
+.actions { display: flex; 
+    justify-content: flex-end; 
+    gap: 10px; 
+    padding: 12px; }
+
+.btn { border: 0; 
+    padding: 9px 14px; 
+    color: #fff; 
+    font-weight: bold; 
+    text-decoration: none; 
+    cursor: pointer; 
+    font-size: 14px; }
+
+.add { background: #00b400; }
+
+.delete { background: #e60000; }
+
+.console { background: #b8860b; }
+
+.primary { background: #0a6ebd; }
+
+label { display: block; 
+    margin-bottom: 12px; }
+
+.error { color: #c00; }
+
+.json { word-wrap: break-word; }
